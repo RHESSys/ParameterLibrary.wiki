@@ -2,8 +2,8 @@
 
 Tables are provided for vegetation functional types including parameters that are typically calibrated, range of values to test, parameters that should be established from literature derived estimates (rather than calibrated), and the level of impact that varying a parameter may have.    
 
-* Minimum value - lower end of range of values to test    
-* Maximum value - upper end of range of values to test    
+* Minimum value - lower end of value range to test    
+* Maximum value - upper end of value range to test    
 * Importance - parameter has a **high**, **low**, or **medium** impact on performance/processing    
 * Empirical estimation - value should be determined by using real-world data and statistical analysis (**yes**) or calibration/sensitivity analysis should be used to determine acceptable values (**no**)    
 * Modification - parameter is typically calibrated (**standard**) or the default value should be used unless certain expertise is involved (**specialized**)      
