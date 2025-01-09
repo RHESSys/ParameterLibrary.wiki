@@ -1,4 +1,4 @@
-### Parameter values (i.e. vegetation) for RHESSys inputs    
+### Parameter values for RHESSys inputs    
 
 Tables are provided for vegetation functional types including parameters that are typically calibrated, range of values to test, parameters that should be established from literature derived estimates, and the level of impact that varying a parameter may have.    
 
