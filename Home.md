@@ -1,6 +1,6 @@
 ### Parameter values for RHESSys inputs    
 
-Tables are provided for vegetation functional types including parameters that are typically calibrated, range of values to test, parameters that should be established from literature derived estimates, and the level of impact that varying a parameter may have.    
+Tables are provided for vegetation functional types including parameters that are typically calibrated, range of values to test, parameters that should be established from literature derived estimates (rather than calibrated), and the level of impact that varying a parameter may have.    
 
 * Minimum value - lower end of range of values to test    
 * Maximum value - upper end of range of values to test    
