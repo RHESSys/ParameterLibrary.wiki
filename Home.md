@@ -13,6 +13,8 @@ Tables are provided for vegetation functional types including parameters that ar
 [Shrub](https://docs.google.com/spreadsheets/d/14kKq3WJ-nKiBUUMjDAJUPRItxkY25HQQ5YVpNFWq0qc/edit?gid=644100462#gid=644100462)    
 [Grass](https://docs.google.com/spreadsheets/d/14kKq3WJ-nKiBUUMjDAJUPRItxkY25HQQ5YVpNFWq0qc/edit?gid=863390177#gid=863390177)    
 
+For parameter descriptions see the [Parameter Definition Files
+](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files) page
 #### Calibration    
 Vegetation parameters play a critical role in determining the behavior of key processes like evapotranspiration, carbon cycling, energy and water balance. Calibration of these parameters is essential to ensure that models provide realistic, reliable, and meaningful results.  
   
