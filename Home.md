@@ -5,7 +5,7 @@ Tables are provided for vegetation functional types including parameters that ar
 * Minimum value - lower end of range to test    
 * Maximum value - upper end of range to test    
 * Importance - parameter has a **high**, **low**, or **medium** impact on performance/processing    
-* Empirical estimation - value should be determined by using real-world data and statistical analysis (**yes**) or calibration/sensitivity analysis should be used to determine acceptable values (**no**)    
+* Empirical estimation - **yes** = value should be determined by using real-world data and statistical analysis; **no** means rather than using a predetermined value - calibration/sensitivity analysis should be used to determine acceptable values.    
 * Modification - parameter is typically calibrated (**standard**) or the default value should be used unless certain expertise is involved (**specialized**)      
 
 #### Canopy Strata Parameters    
